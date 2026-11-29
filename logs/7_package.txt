@@ -1,0 +1,21 @@
+pkgbuild: Inferring bundle components from contents of /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/tmp.FmHaVBbupI/vst3
+pkgbuild: Writing new component property list to /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/tmp.FmHaVBbupI/vst3.plist
+pkgbuild: Reading components from /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/tmp.FmHaVBbupI/vst3.plist
+pkgbuild: Adding component at Library/Audio/Plug-Ins/VST3/R-Squelch.vst3
+pkgbuild: Wrote package to /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/tmp.FmHaVBbupI/pkgs/rsquelch-vst3.pkg
+pkgbuild: Inferring bundle components from contents of /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/tmp.FmHaVBbupI/au
+pkgbuild: Writing new component property list to /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/tmp.FmHaVBbupI/au.plist
+pkgbuild: Reading components from /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/tmp.FmHaVBbupI/au.plist
+pkgbuild: Adding component at Library/Audio/Plug-Ins/Components/R-Squelch.component
+pkgbuild: Wrote package to /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/tmp.FmHaVBbupI/pkgs/rsquelch-au.pkg
+pkgbuild: Inferring bundle components from contents of /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/tmp.FmHaVBbupI/app
+pkgbuild: Writing new component property list to /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/tmp.FmHaVBbupI/app.plist
+pkgbuild: Reading components from /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/tmp.FmHaVBbupI/app.plist
+pkgbuild: Adding component at Applications/R-Squelch.app
+pkgbuild: Wrote package to /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/tmp.FmHaVBbupI/pkgs/rsquelch-app.pkg
+productbuild: Wrote product to /Users/runner/work/R-Squelch/R-Squelch/out/R-Squelch-0.1.0-Mac.pkg
+total 54040
+drwxr-xr-x   4 runner  staff       128 Nov 29 08:09 .
+drwxr-xr-x  21 runner  staff       672 Nov 29 08:09 ..
+-rw-r--r--   1 runner  staff  13610032 Nov 29 08:09 R-Squelch-0.1.0-Mac.pkg
+-rw-r--r--   1 runner  staff  13606729 Nov 29 08:09 R-Squelch-0.1.0-Mac.zip
