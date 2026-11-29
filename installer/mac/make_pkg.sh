@@ -6,9 +6,10 @@
 #   R-Squelch.component  -> /Library/Audio/Plug-Ins/Components   (Audio Unit: Logic, GarageBand, Ableton…)
 #   R-Squelch.app        -> /Applications                         (standalone)
 set -euo pipefail
-ART="$1"; VER="$2"; OUT="$3"
+ART="$1"; VER="$2"
+mkdir -p "$3"
+OUT="$(cd "$3" && pwd)"          # absolute: the zip step below runs in another folder
 HERE="$(cd "$(dirname "$0")" && pwd)"
-mkdir -p "$OUT"
 WORK="$(mktemp -d)"
 mkdir -p "$WORK/vst3/Library/Audio/Plug-Ins/VST3" "$WORK/au/Library/Audio/Plug-Ins/Components" "$WORK/app/Applications" "$WORK/pkgs" "$WORK/res"
 cp -R "$ART/VST3/R-Squelch.vst3" "$WORK/vst3/Library/Audio/Plug-Ins/VST3/"
